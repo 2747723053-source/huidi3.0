@@ -1,0 +1,13 @@
+{
+  "name": "huidi-gallery",
+  "private": true,
+  "description": "惠帝图片集 · 本地公开图库服务",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}

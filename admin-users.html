@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理用户 · 惠帝图片集</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">惠帝</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="scenes.html">场景</a>
+        <a href="characters.html">人物</a>
+        <a href="props.html">道具</a>
+      </nav>
+      <div id="auth-bar" class="auth-bar" aria-label="账号"></div>
+    </div>
+  </header>
+
+  <main class="admin-users-main">
+    <h1 class="page-title">管理用户</h1>
+    <p class="page-lead">添加或注销账号；密码至少 4 位。默认管理员为 <code>admin</code>，初始密码见服务端首次启动说明。</p>
+
+    <section class="admin-panel" aria-labelledby="add-user-heading">
+      <h2 id="add-user-heading" class="admin-panel__title">添加用户</h2>
+      <form id="add-user-form" class="admin-form">
+        <label class="admin-form__field">
+          <span class="admin-form__label">用户名</span>
+          <input type="text" name="username" required maxlength="64" autocomplete="username" class="admin-form__input">
+        </label>
+        <label class="admin-form__field">
+          <span class="admin-form__label">密码</span>
+          <input type="password" name="password" required minlength="4" autocomplete="new-password" class="admin-form__input">
+        </label>
+        <label class="admin-form__field">
+          <span class="admin-form__label">角色</span>
+          <select name="role" class="admin-form__input">
+            <option value="user">普通用户</option>
+            <option value="admin">管理员</option>
+          </select>
+        </label>
+        <button type="submit" class="auth-bar__btn">添加</button>
+      </form>
+      <p id="add-user-msg" class="admin-msg" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="admin-panel" aria-labelledby="user-list-heading">
+      <h2 id="user-list-heading" class="admin-panel__title">用户列表</h2>
+      <div id="user-table-wrap" class="admin-table-wrap">
+        <p class="admin-msg">加载中…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">返回首页</a></p>
+  </footer>
+  <script src="auth-bar.js?v=1"></script>
+  <script src="admin-users.js?v=1"></script>
+</body>
+</html>

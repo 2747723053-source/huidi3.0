@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>道具 · 惠帝图片集</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">惠帝</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="scenes.html">场景</a>
+        <a href="characters.html">人物</a>
+        <a href="props.html" class="is-active">道具</a>
+      </nav>
+      <div id="auth-bar" class="auth-bar" aria-label="账号"></div>
+    </div>
+  </header>
+
+  <main data-gallery="props">
+    <h1 class="page-title">道具</h1>
+    <p class="page-lead">图库说明加载中…</p>
+
+    <p class="gallery-empty" id="gallery-empty">尚未添加图片。</p>
+    <div class="gallery" id="user-gallery" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">返回首页</a></p>
+  </footer>
+  <script src="owner-config.js"></script>
+  <script src="auth-bar.js?v=1"></script>
+  <script src="gallery-folder.js?v=3"></script>
+</body>
+</html>

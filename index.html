@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>惠帝 · 图片集</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">惠帝</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html" class="is-active">首页</a>
+        <a href="scenes.html">场景</a>
+        <a href="characters.html">人物</a>
+        <a href="props.html">道具</a>
+      </nav>
+      <div id="auth-bar" class="auth-bar" aria-label="账号"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>惠帝</h1>
+      <p>场景、人物与道具——分册收录。访客打开网址仅供欣赏图片；您作为作者把图放进下方文件夹并运行服务即可更新展示。</p>
+    </section>
+
+    <details class="creator-path">
+      <summary class="creator-path__summary">作者放置图片的路径（与 server.js 同级）</summary>
+      <div class="creator-path__body">
+        <ul>
+          <li><strong>场景</strong>：<code>场景/</code>（或 <code>uploads/scenes/</code>）</li>
+          <li><strong>人物</strong>：<code>人物/</code>（或 <code>uploads/characters/</code>）</li>
+          <li><strong>道具</strong>：<code>道具/</code>（或 <code>uploads/props/</code>）</li>
+        </ul>
+        <p class="creator-path__note">支持 jpg、png、webp 等常见格式；可放在上述文件夹根目录或<strong>一层子文件夹</strong>内。终端在项目目录执行 <code>npm start</code> 后，用浏览器访问终端里显示的网址。</p>
+        <p class="creator-path__note">若希望访客<strong>只能看、不能删改</strong>：服务端设置环境变量 <code>HUIDI_UPLOAD_TOKEN</code>，访客浏览器不要配置密钥（保持 <code>owner-config.js</code> 里为空）；您可用默认管理员 <code>admin</code>（初始密码 <code>123456</code>，首次启动后可在「管理用户」中修改）登录后在图栏删改。</p>
+      </div>
+    </details>
+
+    <div class="cards">
+      <a class="card" href="scenes.html">
+        <div class="card__img-wrap">
+          <img src="https://picsum.photos/seed/huidi-scene/640/480" alt="场景示例图" width="640" height="480" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">场景</h2>
+          <p class="card__desc">外景与内景、气氛与构图参考。</p>
+        </div>
+      </a>
+      <a class="card" href="characters.html">
+        <div class="card__img-wrap">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;crop=faces&amp;w=640&amp;h=480&amp;q=80" alt="人像近景示例" width="640" height="480" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">人物</h2>
+          <p class="card__desc">造型、神态与角色设定素材。</p>
+        </div>
+      </a>
+      <a class="card" href="props.html">
+        <div class="card__img-wrap">
+          <img src="https://picsum.photos/seed/huidi-prop/640/480" alt="道具示例图" width="640" height="480" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">道具</h2>
+          <p class="card__desc">器物、陈设与手持物细节。</p>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>惠帝 · 图片集 · 请在项目目录运行 npm start，通过终端给出的网址访问；图片来自「场景」「人物」「道具」等文件夹。</p>
+  </footer>
+  <script src="auth-bar.js?v=1"></script>
+</body>
+</html>
